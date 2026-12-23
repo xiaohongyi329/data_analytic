@@ -1,0 +1,13 @@
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+rdkit==2025.9.6
+beautifulsoup4
+lxml
+joblib
+
+# Optional document rebuild dependencies, use the configured artifact runtime:
+# python-docx
+# Pillow
+# LibreOffice for conversion to PDF

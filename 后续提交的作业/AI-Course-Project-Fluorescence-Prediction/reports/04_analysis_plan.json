@@ -1,0 +1,81 @@
+{
+  "status": "Frozen before any model fitting; document later deviations",
+  "input_source": "04_modeling_records.csv; 04_split_assignments.csv; unchanged 03_molecular_descriptors.csv and 03_morgan_features.npz",
+  "target": "emission_nm",
+  "molecule_features": "12 fixed descriptors + 1024-bit chiral Morgan fingerprint, radius 2",
+  "solvent_features": "one-hot nominal_solvent_smiles, fit within each training fold; coarse recorded medium label, not full solvent/pH/cosolvent conditions",
+  "forbidden_inputs": [
+    "Ex (nm)",
+    "ST (nm)",
+    "QY",
+    "extinction coefficients",
+    "Reference",
+    "source_csv_line",
+    "record_id",
+    "scaffold_audit",
+    "source_table_peak_checked",
+    "known_medium_qualification",
+    "dataset_scope",
+    "connectivity_group as a model feature",
+    "partition",
+    "validation_fold"
+  ],
+  "preprocessing": "Ridge: StandardScaler on 12 descriptors fit inside each fold; no scaling of bits. RF: no scaling. No label imputation. One-hot fit inside each fold.",
+  "models": {
+    "median_baseline": {
+      "strategy": "training-fold median"
+    },
+    "ridge_structure_solvent": {
+      "alpha": [
+        0.1,
+        1,
+        10,
+        100,
+        1000
+      ]
+    },
+    "random_forest_structure_solvent": {
+      "n_estimators": 300,
+      "min_samples_leaf": [
+        1,
+        3,
+        5
+      ],
+      "max_features": [
+        0.3,
+        1.0
+      ],
+      "random_state": 42
+    },
+    "random_forest_structure_only": {
+      "n_estimators": 300,
+      "hyperparameters": "Reuse selected RF+nominal-solvent settings; no independent tuning in primary ablation",
+      "random_state": 42
+    }
+  },
+  "selection": "For each family, select settings by mean of 5 development-fold record MAEs; pick main learned family by same score. RF solvent ablation: same hyperparameters as selected RF+solvent for controlled comparison; structure-only tuned results may be supplementary and explicitly labeled.",
+  "primary_metric": "record-level MAE in nm",
+  "secondary_metrics": [
+    "RMSE",
+    "R2",
+    "connectivity-group-balanced MAE (mean absolute error within group, then equal average across groups)"
+  ],
+  "final_evaluation": "After locking settings, refit on all development rows and score all predeclared configurations on fixed test once; never choose settings based on test performance.",
+  "reliability": "1000 paired test CONNECTIVITY-GROUP bootstrap resamples, seed 42; all rows per sampled group retained; percentile intervals for MAE and paired differences. Additional fixed-model sensitivity excludes the eight condition-audited records; report group/record counts and do not claim random source-quality sampling.",
+  "error_analysis": "Report signed residuals and absolute errors, extreme errors with source IDs, counts by solvent and wavelength; no post-test exclusions to improve score.",
+  "limitations": [
+    "Same scaffold families or papers may span molecule-disjoint sets; no claim of new-scaffold or new-lab generalization.",
+    "No final source-value or cyanine-subclass audit yet.",
+    "No claim of causal solvent effects or applicability to the full cyclodextrin complex.",
+    "One-hot solvent encoding does not describe new solvents mechanistically.",
+    "Morgan fingerprints are local hashed patterns; collisions possible; do not fully describe conjugation, 3D conformation or aggregation."
+  ],
+  "grouping": "connectivity_group: canonical SMILES with stereochemical annotations ignored for GROUPING ONLY; retain original stereospecific structures as model inputs",
+  "scope_notes": [
+    "Keep 1096 records without score-driven filtering; broaden title to public dye fluorescence prediction.",
+    "Eight peaks and medium annotations checked in one primary source; remaining rows not independently source-value checked.",
+    "Eight audited records include known buffers/co-solvents; nominal category is incomplete. Do not silently relabel only these inputs.",
+    "Final split replaces provisional step3 assignments before any models were fit.",
+    "Primary interpretation is within-source-distribution prediction for held-out connectivity groups, not new scaffolds or labs."
+  ]
+}

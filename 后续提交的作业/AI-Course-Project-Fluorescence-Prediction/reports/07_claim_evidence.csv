@@ -1,0 +1,11 @@
+﻿claim_id,claim,evidence_file,locator,verification
+C01,候选记录1096条，开发905条，测试191条,04_scope_summary.json,retained_records/development_records/test_records,programmatically reconciled to saved results; user review pending
+C02,基线测试MAE=82.38 nm，RMSE=97.58 nm,06_test_metrics.csv,model=baseline; mae_nm/rmse_nm,programmatically reconciled to saved results; user review pending
+C03,岭回归测试MAE=29.43 nm，RMSE=36.71 nm,06_test_metrics.csv,model=ridge; mae_nm/rmse_nm,programmatically reconciled to saved results; user review pending
+C04,随机森林＋主溶剂测试MAE=24.91 nm，RMSE=35.91 nm,06_test_metrics.csv,model=forest; mae_nm/rmse_nm,programmatically reconciled to saved results; user review pending
+C05,随机森林仅结构测试MAE=25.11 nm，RMSE=35.44 nm,06_test_metrics.csv,model=forest_no_solvent; mae_nm/rmse_nm,programmatically reconciled to saved results; user review pending
+C06,相对基线MAE差值=57.47 nm，成对区间46.69至68.43 nm,06_paired_differences.csv,comparison=baseline minus forest,programmatically reconciled to saved results; user review pending
+C07,相对岭回归MAE差值=4.52 nm，成对区间-1.38至10.18 nm,06_paired_differences.csv,comparison=ridge minus forest,programmatically reconciled to saved results; user review pending
+C08,加入主溶剂MAE差值=0.20 nm，成对区间-0.81至1.22 nm,06_paired_differences.csv,comparison=forest_no_solvent minus forest,programmatically reconciled to saved results; user review pending
+C09,主模型最大测试绝对误差=111.80 nm,06_test_metrics.csv,model=forest; max_absolute_error_nm,programmatically reconciled to saved results; user review pending
+C10,核对一篇原文中8条发射峰；不代表全库核验,04_source_value_checks.csv,all 8 rows; emission_match=True,programmatically reconciled to saved results; user review pending

@@ -1,0 +1,18 @@
+{
+  "status": "checks passed",
+  "pdf_pages": 12,
+  "inline_figures": 4,
+  "tables": 1,
+  "references": 7,
+  "metrics": "All test table MAE/RMSE/R2/bootstrap endpoints match saved CSV at displayed precision",
+  "visual_review": "Author line inspected in PDF. Appendix text verified in DOCX and PDF.",
+  "source_review": "Repository, source-paper abstract, primary Table1, sklearn1.8 docs accessed; metadata checked. See Appendix A for verification scope.",
+  "remaining": [
+    "Git submission"
+  ],
+  "file_hashes": {
+    "论文正文.md": "185cad567823cfe66174235a1c33c7807ebb906bc7d6bb33b0d7341d3d25aa33",
+    "论文_肖＊亦_374＊＊＊＊＊＊＊＊＊92.docx": "a0fa1fb0cbb148c27f4313e938464582b801eb2bd062356e63257ccad0e25538",
+    "论文_肖＊亦_374＊＊＊＊＊＊＊＊＊92.pdf": "b6735aca3db69a69be4757bae096488744b36f0482a7d1f3fca4a0eb750d60e5"
+  }
+}

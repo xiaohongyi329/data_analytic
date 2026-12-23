@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sklearn18",
+    "url": "https://scikit-learn.org/1.8/common_pitfalls.html",
+    "status": 200
+  },
+  {
+    "id": "ridge18",
+    "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.Ridge.html",
+    "status": 200
+  },
+  {
+    "id": "rf18",
+    "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.ensemble.RandomForestRegressor.html",
+    "status": 200
+  },
+  {
+    "id": "rdkit",
+    "url": "https://www.rdkit.org/docs/GettingStartedInPython.html",
+    "error": "406 Client Error: Not Acceptable for url: https://www.rdkit.org/docs/GettingStartedInPython.html"
+  }
+]

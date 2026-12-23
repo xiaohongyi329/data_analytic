@@ -1,0 +1,45 @@
+{
+  "candidate_rows": 1096,
+  "excluded_missing_emission": 400,
+  "molecules": 540,
+  "solvents": 14,
+  "emission_quantiles": {
+    "0.0": 480.0,
+    "0.25": 651.0,
+    "0.5": 703.5,
+    "0.75": 788.0,
+    "1.0": 923.0
+  },
+  "molecule_record_counts": {
+    "1": 298,
+    "2": 82,
+    "3": 79,
+    "4": 40,
+    "5": 23,
+    "6": 11,
+    "8": 7
+  },
+  "histogram_edges_nm": [
+    475,
+    500,
+    525,
+    550,
+    575,
+    600,
+    625,
+    650,
+    675,
+    700,
+    725,
+    750,
+    775,
+    800,
+    825,
+    850,
+    875,
+    900,
+    925,
+    950
+  ],
+  "scope": "Descriptive exploratory statistics of records, not independent replicated experiments; no causal solvent comparisons."
+}

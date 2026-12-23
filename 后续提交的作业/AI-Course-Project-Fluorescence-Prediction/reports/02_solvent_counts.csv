@@ -1,0 +1,15 @@
+﻿solvent_smiles,records,solvent_name
+O,242,水
+CO,211,甲醇
+CCO,143,乙醇
+CS(C)=O,122,DMSO
+CN(C)C=O,92,DMF
+ClCCl,85,二氯甲烷
+CC#N,71,乙腈
+ClC(Cl)Cl,37,氯仿
+C1CCOC1,23,四氢呋喃
+CC(C)=O,20,丙酮
+CCOC(C)=O,19,乙酸乙酯
+Cc1ccccc1,17,甲苯
+CCCCCC,9,正己烷
+C1COCCO1,5,"1,4-二氧六环"

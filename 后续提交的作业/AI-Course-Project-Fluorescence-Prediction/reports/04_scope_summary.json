@@ -1,0 +1,68 @@
+{
+  "no_model_fitted": true,
+  "input_records": 1096,
+  "retained_records": 1096,
+  "excluded_records_in_step4": 0,
+  "canonical_stereospecific_molecules": 540,
+  "connectivity_groups_ignoring_stereochemistry": 535,
+  "groups_with_multiple_stereospecific_strings": 5,
+  "step3_connectivity_groups_spanning_dev_test": 1,
+  "development_records": 905,
+  "development_stereospecific_molecules": 430,
+  "development_connectivity_groups": 428,
+  "test_records": 191,
+  "test_stereospecific_molecules": 110,
+  "test_connectivity_groups": 107,
+  "final_connectivity_overlap": 0,
+  "cv_folds": [
+    {
+      "fold": 0,
+      "training_records": 738,
+      "validation_records": 167,
+      "training_groups": 342,
+      "validation_groups": 86,
+      "unseen_validation_solvent_records": 0
+    },
+    {
+      "fold": 1,
+      "training_records": 728,
+      "validation_records": 177,
+      "training_groups": 342,
+      "validation_groups": 86,
+      "unseen_validation_solvent_records": 0
+    },
+    {
+      "fold": 2,
+      "training_records": 706,
+      "validation_records": 199,
+      "training_groups": 342,
+      "validation_groups": 86,
+      "unseen_validation_solvent_records": 0
+    },
+    {
+      "fold": 3,
+      "training_records": 711,
+      "validation_records": 194,
+      "training_groups": 343,
+      "validation_groups": 85,
+      "unseen_validation_solvent_records": 0
+    },
+    {
+      "fold": 4,
+      "training_records": 737,
+      "validation_records": 168,
+      "training_groups": 343,
+      "validation_groups": 85,
+      "unseen_validation_solvent_records": 0
+    }
+  ],
+  "unseen_test_solvent_records": 0,
+  "total_scaffolds": 230,
+  "scaffolds_spanning_partitions": 38,
+  "reference_strings_spanning_partitions": 59,
+  "source_emission_peaks_checked": 8,
+  "source_emission_peaks_matching": 8,
+  "known_nominal_water_but_PBS_records": 2,
+  "scope_decision": "Retain all 1096 emission candidates as heterogeneous public dye records. Do not label all as cyanine, Cy7 or near-infrared.",
+  "features": "Reuse unchanged structure descriptors and fingerprints from step3; use original nominal solvent category, not corrected full-medium claims."
+}

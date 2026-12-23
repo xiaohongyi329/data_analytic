@@ -1,0 +1,102 @@
+{
+  "scope": "复核保存的记录、预测和抽样结果。未重新拟合、重新抽样或核查全库原文。",
+  "groups_before_overlap": 1,
+  "groups_after_overlap": 0,
+  "example": {
+    "CY-0422": {
+      "before": "test",
+      "after": "test",
+      "observed_nm": 836.0
+    },
+    "CY-0429": {
+      "before": "development",
+      "after": "test",
+      "observed_nm": 857.0
+    }
+  },
+  "appendix_sample": {
+    "record_ids": [
+      "CY-0006",
+      "CY-0007"
+    ],
+    "same_structure": true,
+    "nominal_solvent_smiles": [
+      "O",
+      "CO"
+    ],
+    "observed_nm": [
+      795.0,
+      808.0
+    ],
+    "predicted_nm": [
+      791.46,
+      788.8566666666667
+    ],
+    "absolute_errors_nm": [
+      3.5399999999999636,
+      19.143333333333317
+    ],
+    "two_record_mae_nm": 11.34166666666664,
+    "observed_difference_nm": 13.0
+  },
+  "saved_source_checks": 8,
+  "pbs_records": [
+    "CY-0195",
+    "CY-1495"
+  ],
+  "development_records": 905,
+  "test_records": 191,
+  "cv_five_fold_mae_nm": {
+    "median_baseline": 74.30382033340014,
+    "ridge_alpha_1": 30.087592136313777,
+    "rf_leaf_1_features_0.3": 26.424635339865297,
+    "rf_structure_only_control": 27.814950112996193
+  },
+  "test_metrics": {
+    "baseline": {
+      "mae_nm": 82.38219895287958,
+      "rmse_nm": 97.58451834125783,
+      "r2": -0.025926933524270224,
+      "bootstrap_mae_95_low": 71.71221462027023,
+      "bootstrap_mae_95_high": 94.4065893954918
+    },
+    "ridge": {
+      "mae_nm": 29.42692429344674,
+      "rmse_nm": 36.714333097571334,
+      "r2": 0.8547801869482277,
+      "bootstrap_mae_95_low": 25.098417568535645,
+      "bootstrap_mae_95_high": 34.61835676704593
+    },
+    "forest": {
+      "mae_nm": 24.908865619546244,
+      "rmse_nm": 35.91213066516881,
+      "r2": 0.86105691711186,
+      "bootstrap_mae_95_low": 19.40268826500297,
+      "bootstrap_mae_95_high": 30.57978497064579
+    },
+    "forest_no_solvent": {
+      "mae_nm": 25.109851884243316,
+      "rmse_nm": 35.441694467430125,
+      "r2": 0.8646732847697707,
+      "bootstrap_mae_95_low": 19.81480572072726,
+      "bootstrap_mae_95_high": 30.633544650514846
+    }
+  },
+  "paired_mae_nm": {
+    "baseline minus forest": {
+      "mae_reduction_nm": 57.47333333333333,
+      "lower_nm": 46.68559693639401,
+      "upper_nm": 68.42621335021255
+    },
+    "ridge minus forest": {
+      "mae_reduction_nm": 4.518058673900494,
+      "lower_nm": -1.380947848453694,
+      "upper_nm": 10.176540074041274
+    },
+    "forest_no_solvent minus forest": {
+      "mae_reduction_nm": 0.2009862646970717,
+      "lower_nm": -0.8051612259097208,
+      "upper_nm": 1.2151432368229826
+    }
+  }
+}

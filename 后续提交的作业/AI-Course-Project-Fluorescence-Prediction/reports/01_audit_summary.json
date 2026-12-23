@@ -1,0 +1,109 @@
+{
+  "rows": 1496,
+  "columns": [
+    "SMILES",
+    "Solvent",
+    "Ex (nm)",
+    "Em (nm)",
+    "ST (nm)",
+    "QY",
+    "¦Å (cm-1M-1)",
+    "Log(¦Å)",
+    "Reference"
+  ],
+  "sha256": "a5ea00ea0f24a8c74d30bcda9f0fd7b25fc4b6d7848d4f9875649717b083c51b",
+  "rdkit_version": "2025.09.6",
+  "missing_fields": {
+    "SMILES": 0,
+    "Solvent": 0,
+    "Ex (nm)": 13,
+    "Em (nm)": 400,
+    "ST (nm)": 401,
+    "QY": 781,
+    "¦Å (cm-1M-1)": 505,
+    "Log(¦Å)": 505,
+    "Reference": 0
+  },
+  "exact_duplicate_excess_rows": 0,
+  "molecule": {
+    "unique_raw_strings": 792,
+    "unique_canonical": 792,
+    "invalid_rows": 0,
+    "invalid_strings": []
+  },
+  "solvent": {
+    "unique_raw_strings": 14,
+    "unique_canonical": 14,
+    "invalid_rows": 0,
+    "invalid_strings": []
+  },
+  "Ex (nm)": {
+    "numeric_count": 1483,
+    "nonempty_nonnumeric_count": 0,
+    "nonpositive_count": 0,
+    "min": 383.0,
+    "median": 634.0,
+    "max": 991.0
+  },
+  "Em (nm)": {
+    "numeric_count": 1096,
+    "nonempty_nonnumeric_count": 0,
+    "nonpositive_count": 0,
+    "min": 480.0,
+    "median": 703.5,
+    "max": 923.0
+  },
+  "ST (nm)": {
+    "numeric_count": 1095,
+    "nonempty_nonnumeric_count": 0,
+    "nonpositive_count": 0,
+    "min": 3.0,
+    "median": 28.0,
+    "max": 330.0
+  },
+  "QY": {
+    "numeric_count": 715,
+    "nonempty_nonnumeric_count": 0,
+    "nonpositive_count": 0,
+    "min": 0.00016,
+    "median": 0.0875,
+    "max": 1.0,
+    "outside_0_1": 0
+  },
+  "emission_candidates": {
+    "rows": 1096,
+    "molecules": 540,
+    "solvents": 14,
+    "unique_molecule_solvent_pairs": 1096,
+    "repeated_pair_groups": 0,
+    "repeated_pairs_with_different_emission": 0,
+    "largest_within_pair_range_nm": 0,
+    "molecules_with_multiple_rows": 242,
+    "nonempty_reference_rows": 1096,
+    "unique_reference_strings": 108,
+    "top_solvent_smiles": {
+      "O": 242,
+      "CO": 211,
+      "CCO": 143,
+      "CS(C)=O": 122,
+      "CN(C)C=O": 92,
+      "ClCCl": 85,
+      "CC#N": 71,
+      "ClC(Cl)Cl": 37
+    }
+  },
+  "emission_below_ex_column_rows": 0,
+  "ST_target_leakage_check": {
+    "complete_rows": 1095,
+    "equal_to_Em_minus_Ex_within_0_1nm": 1086,
+    "max_difference_nm": 1.0,
+    "decision": "Exclude ST from emission-prediction inputs: it encodes the target."
+  },
+  "notes": [
+    "Ex column meaning needs confirmation against author methods and sampled original papers; do not equate excitation and absorption maxima without verification.",
+    "Canonicalization preserves charges, disconnected components and specified stereochemistry; it does not normalize tautomers, salts or protonation states.",
+    "Successful SMILES parsing is a syntax/valence check, not proof of correct structures, cyanine subclass or experimental measurements.",
+    "Candidate records are provisional; no source-paper review or final duplicate handling has been performed.",
+    "No rows were deleted, missing values filled, or models fitted."
+  ]
+}

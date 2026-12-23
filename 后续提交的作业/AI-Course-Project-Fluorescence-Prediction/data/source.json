@@ -1,0 +1,9 @@
+{
+  "usage": "Original data retained; audit only; no modeling or imputation",
+  "git_blob_sha": "ad6dfdbc5cbde8023854476f9c4fd083bcf64465",
+  "paper_doi": "10.1021/acs.jcim.5c00127",
+  "repository": "https://github.com/wenxiang-Song/fluor_pred",
+  "retrieved_utc": "2026-12-20T14:46:50.9497029Z",
+  "source_path": "1_Data aggregation/Dataset_Cyanine.csv",
+  "size": 234815
+}

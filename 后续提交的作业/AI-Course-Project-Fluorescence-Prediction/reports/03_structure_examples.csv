@@ -1,0 +1,4 @@
+﻿record_id,source_csv_line,molecule_canonical,solvent_canonical,reference,MolWt,TPSA,FormalCharge,fingerprint_on_bits
+CY-0004,4,C#CCCCN1/C(=C/C=C2\CCCC(/C=C/C3=[N+](CCCC#C)c4ccc(-c5ccc(OC)cc5)cc4C3(C)C)=C2Cl)C(C)(C)c2cc(-c3ccc(OC)cc3)ccc21,ClCCl,https://doi.org/10.1016/j.saa.2024.124798,800.507,24.71,1.0,74
+CY-0954,954,CCN1/C(=C/C=C2\CCCC(/C=C/C3=[N+](CC)c4ccccc4C3(C)C)=C2Cl)C(C)(C)c2ccccc21,CCO,https://doi.org/10.1016/j.ica.2017.08.001,512.1610000000002,6.25,1.0,53
+CY-1494,1494,Oc1ccc2cc3c(cc2c1)Oc1c2c4c(cc1=C3c1ccccc1)CCC[N+]=4CCC2,ClCCl,https://doi.org/10.1039/d0sc03314f,418.51600000000025,32.47,1.0,52

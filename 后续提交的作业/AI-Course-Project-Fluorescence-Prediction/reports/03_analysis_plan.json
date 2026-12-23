@@ -1,0 +1,74 @@
+{
+  "status": "Planned before fitting; NOT final data lock. Audit dye-family scope first. If scope changes, regenerate partitions before fitting and record reasons; never select scope by model scores.",
+  "input_source": "02_emission_candidates.csv; 03_split_assignments.csv",
+  "target": "emission_nm",
+  "molecule_features": "12 fixed descriptors + 1024-bit chiral Morgan fingerprint, radius 2",
+  "solvent_features": "one-hot solvent_canonical; fit vocabulary on each training fold; handle_unknown=ignore; report unseen-solvent counts",
+  "forbidden_inputs": [
+    "Ex (nm)",
+    "ST (nm)",
+    "QY",
+    "extinction coefficients",
+    "Reference",
+    "source_csv_line",
+    "record_id"
+  ],
+  "preprocessing": "Ridge: StandardScaler on 12 descriptors fit inside each fold; no scaling of bits. RF: no scaling. No label imputation. One-hot fit inside each fold.",
+  "models": {
+    "median_baseline": {
+      "strategy": "training-fold median"
+    },
+    "ridge_structure_solvent": {
+      "alpha": [
+        0.1,
+        1,
+        10,
+        100,
+        1000
+      ]
+    },
+    "random_forest_structure_solvent": {
+      "n_estimators": 300,
+      "min_samples_leaf": [
+        1,
+        3,
+        5
+      ],
+      "max_features": [
+        0.3,
+        1.0
+      ],
+      "random_state": 42
+    },
+    "random_forest_structure_only": {
+      "n_estimators": 300,
+      "min_samples_leaf": [
+        1,
+        3,
+        5
+      ],
+      "max_features": [
+        0.3,
+        1.0
+      ],
+      "random_state": 42
+    }
+  },
+  "selection": "For each family, select settings by mean of 5 development-fold record MAEs; pick main learned family by same score. RF solvent ablation: same hyperparameters as selected RF+solvent for controlled comparison; structure-only tuned results may be supplementary and explicitly labeled.",
+  "primary_metric": "record-level MAE in nm",
+  "secondary_metrics": [
+    "RMSE",
+    "R2",
+    "molecule-balanced MAE (mean within molecule then across molecules)"
+  ],
+  "final_evaluation": "After locking settings, refit on all development rows and score all predeclared configurations on fixed test once; never choose settings based on test performance.",
+  "reliability": "1000 paired bootstrap resamples of test molecule groups with seed 42, carry all rows per sampled molecule; percentile intervals for MAE and paired MAE differences. Conditional uncertainty, not retraining or external validation.",
+  "error_analysis": "Report signed residuals and absolute errors, extreme errors with source IDs, counts by solvent and wavelength; no post-test exclusions to improve score.",
+  "limitations": [
+    "Same scaffold families or papers may span molecule-disjoint sets; no claim of new-scaffold or new-lab generalization.",
+    "No final source-value or cyanine-subclass audit yet.",
+    "No claim of causal solvent effects or applicability to the full cyclodextrin complex.",
+    "One-hot solvent encoding does not describe new solvents mechanistically.",
+    "Morgan fingerprints are local hashed patterns; collisions possible; do not fully describe conjugation, 3D conformation or aggregation."
+  ]
+}

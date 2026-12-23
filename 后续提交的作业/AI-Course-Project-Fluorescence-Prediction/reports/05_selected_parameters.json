@@ -1,0 +1,20 @@
+{
+  "selection_basis": "minimum mean development-fold MAE; no held-out test scoring",
+  "selected_ridge_configuration": "ridge_alpha_1",
+  "selected_ridge_params": {
+    "alpha": 1
+  },
+  "selected_rf_configuration": "rf_leaf_1_features_0.3",
+  "selected_rf_params": {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  "selected_main_configuration": "rf_leaf_1_features_0.3",
+  "n_estimators": 300,
+  "random_state": 42,
+  "solvent_ablation": "same forest hyperparameters as selected solvent model",
+  "development_records": 905,
+  "development_groups": 428,
+  "heldout_test_scored": false,
+  "interpretation": "Selected development scores have tuning optimism; final holdout evaluation remains necessary."
+}

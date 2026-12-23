@@ -1,0 +1,9 @@
+﻿model,subset,records,groups,excluded_audited_rows,mae_nm
+baseline,all_test,191,107,0,82.38219895287958
+baseline,without_condition_audited_rows,187,106,4,81.73262032085562
+ridge,all_test,191,107,0,29.42692429344674
+ridge,without_condition_audited_rows,187,106,4,29.54783826545931
+forest,all_test,191,107,0,24.908865619546248
+forest,without_condition_audited_rows,187,106,4,24.280089126559712
+forest_no_solvent,all_test,191,107,0,25.10985188424332
+forest_no_solvent,without_condition_audited_rows,187,106,4,24.602552900696026

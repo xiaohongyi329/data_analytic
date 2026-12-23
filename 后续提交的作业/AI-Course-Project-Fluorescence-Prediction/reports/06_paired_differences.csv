@@ -1,0 +1,4 @@
+﻿comparison,mae_reduction_nm,paired_group_bootstrap_95_low,paired_group_bootstrap_95_high
+baseline minus forest,57.47333333333333,46.68559693639401,68.42621335021255
+ridge minus forest,4.518058673900491,-1.380947848453694,10.17654007404127
+forest_no_solvent minus forest,0.2009862646970717,-0.805161225909721,1.215143236822982

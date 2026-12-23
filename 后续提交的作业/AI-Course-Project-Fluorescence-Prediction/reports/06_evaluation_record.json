@@ -1,0 +1,14 @@
+{
+  "test_scored": true,
+  "training_records": 905,
+  "test_records": 191,
+  "test_groups": 107,
+  "selected_parameters_sha256_before_scoring": "83ec69fdd23bcf9384ce2c6fff8cb257f7e04d9b4e12e33b08d8d60452f14b6f",
+  "main_model": "forest chosen before holdout evaluation",
+  "bootstrap": "1000 paired connectivity-group resamples seed42; 95% percentile intervals conditional on fixed models; not individual prediction intervals, not repeated retraining, not full paper-level dependence",
+  "top10_forest_squared_error_fraction": 0.36062890972947215,
+  "top10_forest_absolute_error_fraction": 0.1966043055382343,
+  "audited_condition_rows_in_test": 4,
+  "test_labels_not_used_for_fitting": true,
+  "no_retuning_or_exclusion_after_scoring": true
+}

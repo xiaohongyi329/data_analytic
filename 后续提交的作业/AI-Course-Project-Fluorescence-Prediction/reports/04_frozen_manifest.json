@@ -1,0 +1,8 @@
+{
+  "Dataset_Cyanine_original.csv": "a5ea00ea0f24a8c74d30bcda9f0fd7b25fc4b6d7848d4f9875649717b083c51b",
+  "04_modeling_records.csv": "a36b6836e18aedbbc4f936155a8e3864a8dcfb4b4e346da52284461ae89d157d",
+  "04_split_assignments.csv": "b0e810abb595d3bf5a5d68240512d6f231a09715f0dcc200fc20a09d9865a9e2",
+  "03_molecular_descriptors.csv": "99d75242078b1b4d5b47d64cc670502db69bb26f3e2987c836fa41d03458041e",
+  "03_morgan_features.npz": "657604fd28a0ec1bf7b5a12020aa157cf2a343f6db00528925d7861e1c23f500",
+  "04_analysis_plan.json": "87ec9454fee00cdaace07db09651438f321222a819d9505ea2ff6573b44da46b"
+}

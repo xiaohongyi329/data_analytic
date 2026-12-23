@@ -1,0 +1,44 @@
+[
+  {
+    "id": "data_readme",
+    "url": "https://api.github.com/repos/wenxiang-Song/fluor_pred/readme",
+    "status": 200,
+    "bytes": 4726,
+    "preview": "{\"name\":\"README.md\",\"path\":\"README.md\",\"sha\":\"26003bea0669546ace0029cbee24d6156f05074b\",\"size\":2840,\"url\":\"https://api.github.com/repos/wenxiang-Song/fluor_pred/contents/README.md?ref=main\",\"html_url\":\"https://github.com/wenxiang-Song/fluor_pred/blob/main/README.md\",\"git_url\":\"https://api.github.com/repos/wenxiang-Song/fluor_pred/git/blobs/26003bea"
+  },
+  {
+    "id": "ridge_doc",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html",
+    "status": 200,
+    "bytes": 164545,
+    "preview": "Ridge — scikit-learn 1.10.0 documentation Skip to main content Back to top Ctrl + K Install User Guide API Examples Community More Getting Started Release History Glossary Development FAQ Support Related Projects Roadmap Governance Institutional support About us System Settings Light Dark GitHub Choose version Install User Guide API Examples Commun"
+  },
+  {
+    "id": "rf_doc",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html",
+    "status": 200,
+    "bytes": 181540,
+    "preview": "RandomForestRegressor — scikit-learn 1.10.0 documentation Skip to main content Back to top Ctrl + K Install User Guide API Examples Community More Getting Started Release History Glossary Development FAQ Support Related Projects Roadmap Governance Institutional support About us System Settings Light Dark GitHub Choose version Install User Guide API"
+  },
+  {
+    "id": "leakage_doc",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "status": 200,
+    "bytes": 110154,
+    "preview": "12. Common pitfalls and recommended practices — scikit-learn 1.10.0 documentation Skip to main content Back to top Ctrl + K Install User Guide API Examples Community More Getting Started Release History Glossary Development FAQ Support Related Projects Roadmap Governance Institutional support About us System Settings Light Dark GitHub Choose versio"
+  },
+  {
+    "id": "epmc_source",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1021/acs.jcim.5c00127&format=json&resultType=core",
+    "status": 200,
+    "bytes": 8590,
+    "preview": "{\"version\":\"6.9\",\"hitCount\":1,\"request\":{\"queryString\":\"DOI:10.1021/acs.jcim.5c00127\",\"resultType\":\"core\",\"cursorMark\":\"*\",\"pageSize\":25,\"sort\":\"\",\"synonym\":false},\"resultList\":{\"result\":[{\"id\":\"40071775\",\"source\":\"MED\",\"pmid\":\"40071775\",\"doi\":\"10.1021/acs.jcim.5c00127\",\"title\":\"Fluor-Predictor: An Interpretable Tool for Multiproperty Prediction an"
+  },
+  {
+    "id": "fingerprint_metadata",
+    "url": "https://api.crossref.org/works/10.1021/ci100050t",
+    "status": 200,
+    "bytes": 21717,
+    "preview": "{\"status\":\"ok\",\"message-type\":\"work\",\"message-version\":\"1.0.0\",\"message\":{\"indexed\":{\"date-parts\":[[2026,12,22]],\"date-time\":\"2026-12-22T00:04:10Z\",\"timestamp\":1797897850782,\"version\":\"4.11.3\"},\"reference-count\":107,\"publisher\":\"American Chemical Society (ACS)\",\"issue\":\"5\",\"content-domain\":{\"domain\":[],\"crossmark-restriction\":false},\"short-containe"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "doi": "10.1039/d0sc03314f",
+  "pmcid": "PMC8163444",
+  "access_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8163444/fullTextXML",
+  "source_xml_sha256": "fea0a040ea50665caa2ec62ec1c77cb133a0cd85ab49400c48cb1314bdcaa92c",
+  "evidence_location": "Table 1 and its footnote",
+  "observations": [
+    "Paper studies benzo-rosol/rosamine derivatives; not a collection solely of Cy7.",
+    "Two audited nominal-water records correspond to PBS pH 7.4 with 0.1% DMSO.",
+    "Organic media in this table include 1% DMSO.",
+    "Eight audited emission peaks agree with Table 1; no assertion that all dataset values are verified."
+  ]
+}

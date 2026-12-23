@@ -1,0 +1,14 @@
+﻿compound,medium_text,absorption_nm,emission_nm
+BRosol,PBS pH 7.4,516,586
+BRosol,CH 2 Cl 2,525,611
+BRosol,CH 3 CN,515,589
+BRosol,Ethanol,520,595
+BRosol,0.3 EtOH/PBS (pH 7.4),515,590
+BRosol-E,PBS pH 7.4,453,601
+BRosol-E,CH 2 Cl 2,478,591
+BRosol-E,CH 3 CN,512,595
+BRosol-E,Ethanol,471,595
+BRosol-P,PBS pH 7.4,476,591
+BRosol-P,CH 2 Cl 2,517,585
+BRosol-P,CH 3 CN,466,590
+BRosol-P,Ethanol,514,589

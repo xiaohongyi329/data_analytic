@@ -1,0 +1,70 @@
+{
+  "seed": 42,
+  "no_model_fitted": true,
+  "dataset_status": "Provisional: scope audit required before model fitting; scope changes require regenerated splits and documented reasons.",
+  "development_rows": 887,
+  "development_molecules": 432,
+  "test_rows": 209,
+  "test_molecules": 108,
+  "molecule_overlap": 0,
+  "development_validation_folds": [
+    {
+      "fold": 0,
+      "training_rows": 704,
+      "training_molecules": 345,
+      "validation_rows": 183,
+      "validation_molecules": 87
+    },
+    {
+      "fold": 1,
+      "training_rows": 720,
+      "training_molecules": 345,
+      "validation_rows": 167,
+      "validation_molecules": 87
+    },
+    {
+      "fold": 2,
+      "training_rows": 704,
+      "training_molecules": 346,
+      "validation_rows": 183,
+      "validation_molecules": 86
+    },
+    {
+      "fold": 3,
+      "training_rows": 708,
+      "training_molecules": 346,
+      "validation_rows": 179,
+      "validation_molecules": 86
+    },
+    {
+      "fold": 4,
+      "training_rows": 712,
+      "training_molecules": 346,
+      "validation_rows": 175,
+      "validation_molecules": 86
+    }
+  ],
+  "fixed_descriptor_names": [
+    "MolWt",
+    "MolLogP",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RotatableBonds",
+    "RingCount",
+    "AromaticRings",
+    "FractionCSP3",
+    "HeavyAtoms",
+    "FormalCharge",
+    "Heteroatoms"
+  ],
+  "fingerprint_size": 1024,
+  "split_file_sha256": "362144d40091b3fa42239ee394e1be0410f1ecf435a2043c107a7ebb46fa9746",
+  "versions": {
+    "rdkit": "2025.09.6",
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.2.3"
+  },
+  "note": "Test labels have not been scored, but full-dataset descriptive statistics were inspected in steps 1-2; this is a fixed holdout, not an external prospective validation."
+}

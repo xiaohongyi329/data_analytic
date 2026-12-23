@@ -1,0 +1,115 @@
+[
+  {
+    "doi": "10.1021/acs.jcim.5c00127",
+    "title": [
+      "Fluor-Predictor: An Interpretable Tool for Multiproperty Prediction and Retrieval of Fluorescent Dyes"
+    ],
+    "authors": [
+      "Wenxiang Song",
+      "Le Xiong",
+      "Xinmin Li",
+      "Yuyang Zhang",
+      "Binya Wang",
+      "Guixia Liu",
+      "Weihua Li",
+      "Youjun Yang",
+      "Yun Tang"
+    ],
+    "journal": [
+      "Journal of Chemical Information and Modeling"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          12
+        ]
+      ]
+    },
+    "volume": "65",
+    "issue": "6",
+    "page": "2854-2867",
+    "url": "https://doi.org/10.1021/acs.jcim.5c00127",
+    "status": "metadata retrieved; human review pending; not proof of all content claims"
+  },
+  {
+    "doi": "10.1039/d0sc03314f",
+    "title": [
+      "Development of photo- and chemo-stable near-infrared-emitting dyes: linear-shape benzo-rosol and its derivatives as unique ratiometric bioimaging platforms"
+    ],
+    "authors": [
+      "Mingchong Dai",
+      "Ye Jin Reo",
+      "Chang Wook Song",
+      "Yun Jae Yang",
+      "Kyo Han Ahn"
+    ],
+    "journal": [
+      "Chemical Science"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "33",
+    "page": "8901-8911",
+    "url": "https://doi.org/10.1039/d0sc03314f",
+    "status": "metadata retrieved; human review pending; not proof of all content claims"
+  },
+  {
+    "doi": "10.1023/A:1010933404324",
+    "title": [
+      "Random Forests"
+    ],
+    "authors": [
+      "Leo Breiman"
+    ],
+    "journal": [
+      "Machine Learning"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    },
+    "volume": "45",
+    "issue": "1",
+    "page": "5-32",
+    "url": "https://doi.org/10.1023/a:1010933404324",
+    "status": "metadata retrieved; human review pending; not proof of all content claims"
+  },
+  {
+    "doi": "10.1080/00401706.1970.10488634",
+    "title": [
+      "Ridge Regression: Biased Estimation for Nonorthogonal Problems"
+    ],
+    "authors": [
+      "Arthur E. Hoerl",
+      "Robert W. Kennard"
+    ],
+    "journal": [
+      "Technometrics"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1970,
+          2
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "page": "55-67",
+    "url": "https://doi.org/10.1080/00401706.1970.10488634",
+    "status": "metadata retrieved; source-content and human review pending"
+  }
+]
